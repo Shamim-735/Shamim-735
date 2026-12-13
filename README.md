@@ -1,16 +1,61 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Shamim-735/Shamim-735** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=Syed%20Alauddin%20Shamim&fontSize=42&fontAlignY=38&color=gradient&customColorList=6,12,20,24&fontColor=ffffff&desc=Software%20Developer%20%E2%80%A2%20Flutter%20%E2%80%A2%20Python&descAlignY=58&descSize=18" alt="Profile banner" />
 
-Here are some ideas to get you started:
+[![GitHub followers](https://img.shields.io/github/followers/Shamim-735?style=for-the-badge&logo=github&logoColor=white&labelColor=111827&color=6366f1)](https://github.com/Shamim-735)
+[![Profile views](https://komarev.com/ghpvc/?username=Shamim-735&style=for-the-badge&color=6366f1&label=PROFILE+VIEWS)](https://github.com/Shamim-735)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Building practical software across mobile, web, desktop, and security tooling.**
+
+</div>
+
+## 🚀 About Me
+
+- 📱 Building cross-platform applications with **Dart and Flutter**
+- 🐍 Developing automation and security tools with **Python**
+- 🌐 Creating web experiences with **JavaScript, HTML, and CSS**
+- ⚙️ Working with **C and C++** for low-level and systems-focused development
+- 🧩 Interested in full-stack products, developer tools, and cybersecurity
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=dart,flutter,python,js,html,css,c,cpp,docker,git,github,vscode&perline=6" alt="Programming languages and tools" />
+
+</div>
+
+## 📌 Featured Projects
+
+| Project | Description | Technologies |
+|---|---|---|
+| [BoiPath](https://github.com/Shamim-735/BoiPath) | A mobile and backend-oriented book discovery project | Flutter, Dart, Docker |
+| [Sentinel](https://github.com/Shamim-735/Sentinel-main) | Security scanning and report generation toolkit | Python |
+| [MediAlert](https://github.com/Shamim-735/MediAlert) | Cross-platform medication reminder application | Flutter, Dart |
+| [Weather App](https://github.com/Shamim-735/Weather_app) | Weather data application for locations across Bangladesh | Flutter, Dart |
+| [Portfolio](https://github.com/Shamim-735/shamim-portfolio) | Personal portfolio with Netlify deployment support | JavaScript |
+| [Dart CLI Calculator](https://github.com/Shamim-735/dart-cli-calculator) | Command-line calculator written in Dart | Dart |
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Shamim-735&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shamim-735&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+
+</div>
+
+## 🤝 Connect
+
+<div align="center">
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge&logo=google-chrome&logoColor=white)](https://github.com/Shamim-735/shamim-portfolio)
+[![GitHub](https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shamim-735)
+
+</div>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=gradient&customColorList=6,12,20,24" alt="Footer banner" />
+
+</div>

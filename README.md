@@ -9,15 +9,15 @@
 
 </div>
 
-## 🚀 About Me
+## About Me
 
-- 📱 Building cross-platform applications with **Dart and Flutter**
-- 🐍 Developing automation and security tools with **Python**
-- 🌐 Creating web experiences with **JavaScript, HTML, and CSS**
-- ⚙️ Working with **C and C++** for low-level and systems-focused development
-- 🧩 Interested in full-stack products, developer tools, and cybersecurity
+- <img src="https://cdn.simpleicons.org/flutter/02569B" width="18" alt="Flutter" /> Building cross-platform applications with **Dart and Flutter**
+- <img src="https://cdn.simpleicons.org/python/3776AB" width="18" alt="Python" /> Developing automation and security tools with **Python**
+- <img src="https://cdn.simpleicons.org/javascript/F7DF1E" width="18" alt="JavaScript" /> Creating web experiences with **JavaScript, HTML, and CSS**
+- <img src="https://cdn.simpleicons.org/cplusplus/00599C" width="18" alt="C++" /> Working with **C and C++** for low-level and systems-focused development
+- <img src="https://cdn.simpleicons.org/openbugbounty/005C9C" width="18" alt="Security" /> Interested in full-stack products, developer tools, and cybersecurity
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 <div align="center">
 
@@ -25,7 +25,7 @@
 
 </div>
 
-## 📌 Featured Projects
+## Featured Projects
 
 | Project | Description | Technologies |
 |---|---|---|
@@ -36,7 +36,7 @@
 | [Portfolio](https://github.com/Shamim-735/shamim-portfolio) | Personal portfolio with Netlify deployment support | JavaScript |
 | [Dart CLI Calculator](https://github.com/Shamim-735/dart-cli-calculator) | Command-line calculator written in Dart | Dart |
 
-## 📊 GitHub Statistics
+## GitHub Statistics
 
 <div align="center">
 
@@ -45,7 +45,7 @@
 
 </div>
 
-## 🤝 Connect
+## Connect
 
 <div align="center">
 

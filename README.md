@@ -30,7 +30,7 @@
 | Project | Description | Technologies |
 |---|---|---|
 | [BoiPath](https://github.com/Shamim-735/BoiPath) | A mobile and backend-oriented book discovery project | Flutter, Dart, Docker |
-| [Sentinel](https://github.com/Shamim-735/Sentinel-main) | Security scanning and report generation toolkit | Python |
+| [WarrantyVault](https://github.com/Shamim-735/warranty_vault) | Cross-platform app for tracking product warranties, documents, and repairs | Flutter, Dart |
 | [MediAlert](https://github.com/Shamim-735/MediAlert) | Cross-platform medication reminder application | Flutter, Dart |
 | [Weather App](https://github.com/Shamim-735/Weather_app) | Weather data application for locations across Bangladesh | Flutter, Dart |
 | [Portfolio](https://github.com/Shamim-735/shamim-portfolio) | Personal portfolio with Netlify deployment support | JavaScript |

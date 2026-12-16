@@ -30,6 +30,7 @@
 | Project | Description | Technologies |
 |---|---|---|
 | [BoiPath](https://github.com/Shamim-735/BoiPath) | A mobile and backend-oriented book discovery project | Flutter, Dart, Docker |
+| [KryonBD Electronics Store](https://github.com/Shamim-735/kryonbd_electronics_store) | A Vercel-ready electronics storefront with a hidden admin portal | HTML, CSS, JavaScript, Vercel |
 | [WarrantyVault](https://github.com/Shamim-735/warranty_vault) | Cross-platform app for tracking product warranties, documents, and repairs | Flutter, Dart |
 | [MediAlert](https://github.com/Shamim-735/MediAlert) | Cross-platform medication reminder application | Flutter, Dart |
 | [Weather App](https://github.com/Shamim-735/Weather_app) | Weather data application for locations across Bangladesh | Flutter, Dart |

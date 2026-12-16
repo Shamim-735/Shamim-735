@@ -11,11 +11,15 @@
 
 ## About Me
 
-- <img src="https://cdn.simpleicons.org/flutter/02569B" width="18" alt="Flutter" /> Building cross-platform applications with **Dart and Flutter**
-- <img src="https://cdn.simpleicons.org/python/3776AB" width="18" alt="Python" /> Developing automation and security tools with **Python**
-- <img src="https://cdn.simpleicons.org/javascript/F7DF1E" width="18" alt="JavaScript" /> Creating web experiences with **JavaScript, HTML, and CSS**
-- <img src="https://cdn.simpleicons.org/cplusplus/00599C" width="18" alt="C++" /> Working with **C and C++** for low-level and systems-focused development
-- <img src="https://cdn.simpleicons.org/openbugbounty/005C9C" width="18" alt="Security" /> Interested in full-stack products, developer tools, and cybersecurity
+### <img src="https://cdn.simpleicons.org/flutter/02569B" width="22" alt="Flutter" /> **BUILDING CROSS-PLATFORM APPLICATIONS WITH DART AND FLUTTER**
+
+### <img src="https://cdn.simpleicons.org/python/3776AB" width="22" alt="Python" /> **DEVELOPING AUTOMATION AND SECURITY TOOLS WITH PYTHON**
+
+### <img src="https://cdn.simpleicons.org/javascript/F7DF1E" width="22" alt="JavaScript" /> **CREATING WEB EXPERIENCES WITH JAVASCRIPT, HTML, AND CSS**
+
+### <img src="https://cdn.simpleicons.org/cplusplus/00599C" width="22" alt="C++" /> **WORKING WITH C AND C++ FOR LOW-LEVEL AND SYSTEMS DEVELOPMENT**
+
+### <img src="https://cdn.simpleicons.org/openbugbounty/005C9C" width="22" alt="Security" /> **FOCUSING ON FULL-STACK PRODUCTS, DEVELOPER TOOLS, AND CYBERSECURITY**
 
 ## Tech Stack
 

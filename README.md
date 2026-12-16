@@ -29,13 +29,13 @@
 
 | Project | Description | Technologies |
 |---|---|---|
-| [BoiPath](https://github.com/Shamim-735/BoiPath) | A mobile and backend-oriented book discovery project | Flutter, Dart, Docker |
-| [KryonBD Electronics Store](https://github.com/Shamim-735/kryonbd_electronics_store) | A Vercel-ready electronics storefront with a hidden admin portal | HTML, CSS, JavaScript, Vercel |
-| [WarrantyVault](https://github.com/Shamim-735/warranty_vault) | Cross-platform app for tracking product warranties, documents, and repairs | Flutter, Dart |
-| [MediAlert](https://github.com/Shamim-735/MediAlert) | Cross-platform medication reminder application | Flutter, Dart |
-| [Weather App](https://github.com/Shamim-735/Weather_app) | Weather data application for locations across Bangladesh | Flutter, Dart |
-| [Portfolio](https://github.com/Shamim-735/shamim-portfolio) | Personal portfolio with Netlify deployment support | JavaScript |
-| [Dart CLI Calculator](https://github.com/Shamim-735/dart-cli-calculator) | Command-line calculator written in Dart | Dart |
+| [BoiPath](https://github.com/Shamim-735/BoiPath) | **A MOBILE AND BACKEND-ORIENTED BOOK DISCOVERY PROJECT** | Flutter, Dart, Docker |
+| [KryonBD Electronics Store](https://github.com/Shamim-735/kryonbd_electronics_store) | **A VERCEL-READY ELECTRONICS STOREFRONT WITH A HIDDEN ADMIN PORTAL** | HTML, CSS, JavaScript, Vercel |
+| [WarrantyVault](https://github.com/Shamim-735/warranty_vault) | **A CROSS-PLATFORM APP FOR TRACKING PRODUCT WARRANTIES, DOCUMENTS, AND REPAIRS** | Flutter, Dart |
+| [MediAlert](https://github.com/Shamim-735/MediAlert) | **A CROSS-PLATFORM MEDICATION REMINDER APPLICATION** | Flutter, Dart |
+| [Weather App](https://github.com/Shamim-735/Weather_app) | **A WEATHER DATA APPLICATION FOR LOCATIONS ACROSS BANGLADESH** | Flutter, Dart |
+| [Portfolio](https://github.com/Shamim-735/shamim-portfolio) | **A PERSONAL PORTFOLIO WITH NETLIFY DEPLOYMENT SUPPORT** | JavaScript |
+| [Dart CLI Calculator](https://github.com/Shamim-735/dart-cli-calculator) | **A COMMAND-LINE CALCULATOR WRITTEN IN DART** | Dart |
 
 ## GitHub Statistics
 

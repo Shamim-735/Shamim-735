@@ -38,7 +38,7 @@
 | [WarrantyVault](https://github.com/Shamim-735/warranty_vault) | **A CROSS-PLATFORM APP FOR TRACKING PRODUCT WARRANTIES, DOCUMENTS, AND REPAIRS** | Flutter, Dart |
 | [MediAlert](https://github.com/Shamim-735/MediAlert) | **A CROSS-PLATFORM MEDICATION REMINDER APPLICATION** | Flutter, Dart |
 | [Weather App](https://github.com/Shamim-735/Weather_app) | **A WEATHER DATA APPLICATION FOR LOCATIONS ACROSS BANGLADESH** | Flutter, Dart |
-| [Portfolio](https://github.com/Shamim-735/shamim-portfolio) | **A PERSONAL PORTFOLIO WITH NETLIFY DEPLOYMENT SUPPORT** | JavaScript |
+| [Portfolio](https://github.com/Shamim-735/shamim-portfolio) | **MY PERSONAL GRAPHICS DESIGNING PORTFOLIO WITH NETLIFY DEPLOYMENT SUPPORT** | JavaScript |
 | [Dart CLI Calculator](https://github.com/Shamim-735/dart-cli-calculator) | **A COMMAND-LINE CALCULATOR WRITTEN IN DART** | Dart |
 
 ## GitHub Statistics
